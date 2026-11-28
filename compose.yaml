@@ -1,0 +1,5 @@
+services:
+  web:
+    image: booking-app
+    env_file:
+      - .env
